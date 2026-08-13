@@ -1,0 +1,47 @@
+# Build
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains Rider
+.idea/
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.log
+
+# Arquivos gerados pelo sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de compilação
+*.dll
+*.exe
+*.pdb
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# Pacotes NuGet restaurados
+packages/
+
+# Arquivos de cobertura de testes
+coverage/
+TestResults/
+
+# Arquivos de publicação
+publish/
+
+# Arquivos de cache
+.nuget/
